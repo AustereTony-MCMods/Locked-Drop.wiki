@@ -39,7 +39,9 @@ If you need disable specific item drop. Such items will have green-color tooltip
 2. Type "/ld deny-this". Settings will be applied and synchronized with client.
 3. Type "/ld save" (only if autosave disabled).
 
-Other
+This can de undone with "/ld allow-this".
+
+Other Commands
 -----
 
 All applied settings can be temporary disabled with "/ld disable" and enabled with "/ld enable". It will cause all items drop on player death. Settings status availble with "/ld status". This changes will also persist through game sessions.
