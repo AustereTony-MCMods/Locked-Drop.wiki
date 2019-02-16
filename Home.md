@@ -13,4 +13,4 @@ Features
 
 Navigation
 -----
-###[Usage](https://github.com/AustereTony-MCMods/Locked-Drop/wiki/Usage)
+### [Usage](https://github.com/AustereTony-MCMods/Locked-Drop/wiki/Usage)
