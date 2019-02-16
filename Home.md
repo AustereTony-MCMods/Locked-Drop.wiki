@@ -1,0 +1,16 @@
+Overview
+-----
+Locked Drop is simple utility for _server and client_ what let you configure any items behavior if player dies. Current functionality allows disable item drop. Сonfiguration is available via chat commands.
+
+_Supported MC versions: 1.12.2_
+
+Features
+-----
+* Disable items drop globally (by registry name and metadata)
+  - Affects all items with same name and meta. 
+* Disable items drop individually (with NBT tag)
+  - Affects only tagged item.
+
+Navigation
+-----
+[Usage]()
