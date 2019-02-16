@@ -1,0 +1,49 @@
+Mod Configuration
+-----
+After first world load will be created configuration files "config.json" and "locked_items.json" at "game/config/lockeddrop/" folder. File "locked_items.json" will be empty until any settings applied.
+
+Mod base behavior is configured via "config.json". Available settings:
+
+* "external_config" - mod has internal configuration file within its jar at "assets/lockeddrop/", so you can use it instead external one. Set this value to "false" within external config and external one will be ignored. Also you will need transfer all settings from external "locked_items.json" to empty internal one.
+* "settings_tooltips" - if "true" customized items will show "Doesn't drop out at death" note.
+* "enable_autosave" - if "true" any changes with "/ld" command will be saved automaticaly.
+
+Items Configuration
+-----
+
+To configure items you need start game and go to singleplayer or server world. All configuration performs with chat commands. Type "/ld help" to see available commands with description.
+
+For most commands usage you need hold item in main hand.
+
+All settings saves in "locked_items.json" file and applied on world loading.
+
+Disabling global item drop
+-----
+
+If you need disable it for every such item in world. Items will have aqua-color tooltip note.
+
+1. Take item in main hand.
+2. Type "/ld deny-global". Settings will be applied and synchronized across all players.
+3. Type "/ld save" (only if autosave disabled).
+
+_Important! If item has durability (weapon, tool, etc.) you need also type "/ld deny-subtype" to apply effect to all item conditions. Also it can be used if you want disable drop for all item subtypes (wool, dye, etc.)_
+
+This settings can be undone with "/ld allow-global".
+
+Disabling individual item drop
+-----
+
+If you need disable specific item drop. Such items will have green-color tooltip note.
+
+1. Take item in main hand.
+2. Type "/ld deny-this". Settings will be applied and synchronized with client.
+3. Type "/ld save" (only if autosave disabled).
+
+Other
+-----
+
+All applied settings can be temporary disabled with "/ld disable" and enabled with "/ld enable". It will cause all items drop on player death. Settings status availble with "/ld status". This changes will also persist through game sessions.
+
+To display item list use "/ld settings". This list can be cleared with "/ld clear-all". To make list backup type "/ld backup" and new datastamped "locked_items.json" will be created.
+
+You can edit "locked_items.json" manually and use "/ld reload" to reload settings from file.
