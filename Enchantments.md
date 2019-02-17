@@ -21,7 +21,7 @@ _This base properties can be changed via config._
 
 Enchantments Management
 -----
-Here the enchantment config description:
+Here the enchantment config parameters:
 1. "id" - Unique enchantment id, used by Locked Drop. It must not be changed!
 2. "enabled" - Flag determines if enchantment will exist in game. Set to false to disable it.
 3. "name" - Enchantment name. Can be changed to whatever and will be displayed "as is". 
