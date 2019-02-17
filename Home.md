@@ -13,7 +13,7 @@ Features
 * Enchantment "Preservation"
   - Saves item in inventory if player dies. Can be disabled and fully configured.
 
-Locked Drop supports vanilla and Baubles inventories. See wiki for more info.
+Locked Drop supports vanilla and Baubles inventories.
 
 Navigation
 -----
