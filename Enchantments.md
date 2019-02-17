@@ -2,6 +2,23 @@ Overview
 -----
 Enchantments can be enabled/disabled in "config.json" (enabled by default) and also disabled individually in "enchantments.json" file. Locked Drop adds only one enchantment ("Preservation") now.
 
+Enchantments List
+-----
+
+### Preservation
+
+Keeps enchanted item in inventory if player dies.
+
+Properties:
+ - **rarity:** rare
+ - **min lvl:** 15
+ - **max lvl:** 25
+ - **suitable:** for all items
+ - **equipment slots:** any
+ - **incompatible with:** Curse of Vanishing
+
+_This base properties can be changed via config._
+
 Enchantments Management
 -----
 Here the enchantment config description:
