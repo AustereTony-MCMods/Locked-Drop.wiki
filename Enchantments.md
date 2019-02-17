@@ -1,0 +1,17 @@
+Overview
+-----
+Enchantments can be enabled/disabled in "config.json" (enabled by default) and also disabled individually in "enchantments.json" file. Locked Drop adds only one enchantment ("Preservation") now.
+
+Enchantments Management
+-----
+Here the enchantment config description:
+1. "id" - Unique enchantment id, used by Locked Drop. It must not be changed!
+2. "enabled" - Flag determines if enchantment will exist in game. Set to false to disable it.
+3. "name" - Enchantment name. Can be changed to whatever and will be displayed "as is". 
+4. "rarity" - Enchantment rarity, which determines chances to enchant something and get this enchantment. There are four rarity types: "COMMON", "UNCOMMON", "RARE" and "VERY_RARE". You should exactly use this values.
+5. "min_ench_level" - Minimum enchantment level to get this enchantment. Normal range is 0 - 30 (available at enchantment tabel).
+6. "max_ench_level" - Maximum enchantment level to get this enchantment. 
+7. "valid_for" - Determines items whhick can be enchanted. Available values: "ALL", "ARMOR", "ARMOR_FEET", "ARMOR_LEGS", "ARMOR_CHEST", "ARMOR_HEAD", "WEAPON", "DIGGER", "FISHING_ROD", "BREAKABLE", "BOW" and "WEARABLE".
+8. "valid_equipment_slots" - Defines valid equipment slots. Available values: "MAINHAND", "OFFHAND", "FEET", "LEGS", "CHEST" and "HEAD".
+9. "incompatible_with" - Defines enchantments what are incompatible with this enchantment. Values are registry names of enchantments.
+10. "invalid_items" - Defines items which can not be enchanted with this enchantment. Values are registry names of items.
