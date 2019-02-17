@@ -10,6 +10,10 @@ Features
   - Affects all items with same name and meta. 
 * Disable items drop individually (with NBT tag)
   - Affects only tagged item.
+* Enchantment "Preservation"
+  - Saves item in inventory if player dies. Can be disabled and fully configured.
+
+Locked Drop supports vanilla and Baubles inventories. See wiki for more info.
 
 Navigation
 -----
