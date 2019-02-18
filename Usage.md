@@ -55,11 +55,11 @@ You can edit "locked_items.json" manually and use "/ld reload" to reload setting
 Custom Localization
 -----
 
-To manage localization always lang files used (located in mod jar archive), but there are easy way to change standard localization or provide new one for some not included language.
+To provide localization .lang files always used (located in mod jar archive), but there are easy way to change standard localization or provide new one for some other language.
 
 ### Usage
 
-After game loading in mod config directory will be created new "localization.json" file (client only). This file allows inject custom translation for any existing text properties. Stock file contains translation for tooltip notes from Locked Drop and you can change it or add translation for any other language.
+After game loading in mod config directory will be created new "localization.json" file (client only). This file allows inject custom translation for any existing text properties. Base file contains translation for tooltip notes from Locked Drop and you can change it or add translation for any other language.
 
 The structure is pretty self explanatory, and if you have base knowledge of json syntax you will figure out how it works. 
 
