@@ -1,6 +1,6 @@
 Overview
 -----
-Locked Drop is simple utility for _server and client_ what let you configure any items behavior on player death. Current functionality allows disable item drop. Сonfiguration is available via chat commands.
+Locked Drop is simple utility for _server and client_. Current functionality allows disable item drop. Сonfiguration is available via chat commands.
 
 _Supported MC versions: 1.12.2_
 
