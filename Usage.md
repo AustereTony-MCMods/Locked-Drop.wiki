@@ -2,6 +2,8 @@ Mod Configuration
 -----
 After first world load will be created configuration files "config.json" and "locked_items.json" at "game/config/lockeddrop/" folder. File "locked_items.json" will be empty until any settings applied.
 
+Settings automatically synchronizes with clients, config may exist only at server (but "enchantments.json" should be provided for client).
+
 Mod base behavior is configured via "config.json". Available settings:
 
 * "external_config" - mod has internal configuration file within its jar at "assets/lockeddrop/", so you can use it instead external one. Set this value to "false" within external config and external one will be ignored. Also you will need transfer all settings from external "locked_items.json" to empty internal one.
@@ -49,3 +51,21 @@ All applied settings can be temporary disabled with "/ld disable" and enabled wi
 To display item list use "/ld settings". This list can be cleared with "/ld clear-all". To make list backup type "/ld backup" and new datastamped "locked_items.json" will be created.
 
 You can edit "locked_items.json" manually and use "/ld reload" to reload settings from file.
+
+Custom Localization
+-----
+
+To manage localization always lang files used (located in mod jar archive), but there are easy way to change standard localization or provide new one for some not included language.
+
+### Usage
+
+After game loading in mod config directory will be created new "localization.json" file (client only). This file allows inject custom translation for any existing text properties. Stock file contains translation for tooltip notes from Locked Drop and you can change it or add translation for any other language.
+
+The structure is pretty self explanatory, and if you have base knowledge of json syntax you will figure out how it works. 
+
+### Some Tips
+* language code must be in lower case
+* "key" field is translation key, which used in .lang files
+* "value" is translation;
+* all translations (mc and other mods) with common .lang files can be overriden by this file values
+
