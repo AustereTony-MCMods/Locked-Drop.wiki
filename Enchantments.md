@@ -29,6 +29,6 @@ Here the enchantment config parameters:
 5. "min_ench_level" - Minimum enchantment level to get this enchantment. Normal range is 0 - 30 (available at enchantment table).
 6. "max_ench_level" - Maximum enchantment level to get this enchantment. 
 7. "valid_for" - Determines item groups which can be enchanted. Available values: "ALL", "ARMOR", "ARMOR_FEET", "ARMOR_LEGS", "ARMOR_CHEST", "ARMOR_HEAD", "WEAPON", "DIGGER", "FISHING_ROD", "BREAKABLE", "BOW" and "WEARABLE".
-8. "valid_equipment_slots" - Defines valid equipment slots. Available values: "MAINHAND", "OFFHAND", "FEET", "LEGS", "CHEST" and "HEAD".
+8. "valid_equipment_slots" - Defines valid equipment slots. Available values: "MAINHAND", "OFFHAND", "FEET", "LEGS", "CHEST" and "HEAD". You may use "ALL" value to define it for all slots at once.
 9. "incompatible_with" - Defines enchantments what are incompatible with this enchantment. Values are registry names of enchantments.
 10. "invalid_items" - Defines items which can not be enchanted with this enchantment. Values are registry names of items.
