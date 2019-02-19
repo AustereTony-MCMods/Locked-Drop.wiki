@@ -28,7 +28,9 @@ This mod based on coremod and will apply bytecode transformations (using ASM lib
 
 All logic running only at server side. All settings saved and used on server side. Configuration and settings files will be created on first game start after mod installation. Mod data saved in standalone files in configs directory.
 
-## Data Sync 
+Mod also supports configuration and settings loading from mod jar file. Look for guide at overall settings page.
+
+### Data Sync 
 
 In case of server using you must follow this rules:
 
@@ -47,5 +49,3 @@ If you disabled some item drop _globally_ all data will be saved here. All data 
 4. **Custom Localization**
 
 There are ability to change translation of anything (this is actually for editing tooltip notes translation) using handy external json file. You should provide this file for client only if it was edited.
-
-Mod also supports configuration and settings loading from mod jar file. Look for guide at overall settings page.
