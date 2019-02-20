@@ -2,8 +2,6 @@ Mod Configuration
 -----
 After first world load will be created configuration files "config.json" and "locked_items.json" at "game/config/lockeddrop/" folder. File "locked_items.json" will be empty until any settings applied.
 
-Settings automatically synchronizes with clients, config may exist only at server (but "enchantments.json" should be provided for client).
-
 Mod base behavior is configured via "config.json". Available settings:
 
 * "external_config" - mod has internal configuration file within its jar at "assets/lockeddrop/", so you can use it instead external one. Set this value to "false" within external config and external one will be ignored. Also you will need transfer all settings from external "locked_items.json" to empty internal one.
