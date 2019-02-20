@@ -30,9 +30,21 @@ All logic running only at server side. All settings saved and used on server sid
 
 Mod also supports configuration and settings loading from mod jar file. Look for guide at overall settings page.
 
-### Data Sync 
+Server-Only Usage
+----
 
-In case of server using you must follow this rules:
+This mod can be used server-side only and will support most of its features:
+- disabling items drop globally (items list saved in file)
+- disabling item drop individually (nbt tag)
+
+However enchantments and tooltips for customized items will not be available. Also configuration commands localization will absent too.
+
+_Also you should set "server_only" flag in "config.json" to "true". It will prevent vain data syncronization logic._
+
+Data Sync (Both Sides Usage Only)
+-----
+
+In case of using it on server and clients you must follow this rules:
 
 1. **Main Config**
 
