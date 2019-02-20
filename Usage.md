@@ -7,7 +7,10 @@ Settings automatically synchronizes with clients, config may exist only at serve
 Mod base behavior is configured via "config.json". Available settings:
 
 * "external_config" - mod has internal configuration file within its jar at "assets/lockeddrop/", so you can use it instead external one. Set this value to "false" within external config and external one will be ignored. Also you will need transfer all settings from external "locked_items.json" to empty internal one.
+* "server_only" - if "true" all synchronizatiuon logic will be disabled. Set it to "true" if installed server-only.
 * "settings_tooltips" - if "true" customized items will show "Doesn't drop out at death" note.
+* "enable_enchantments" - if "true" enchantments will be available in game.
+* "enable_custom_localization" - if "true" file "localization.json" will be created. It can be used to change base localization or provide it for non-supported languages.
 * "enable_autosave" - if "true" any changes with "/ld" command will be saved automaticaly.
 
 Items Configuration
@@ -48,7 +51,7 @@ Other Commands
 
 All applied settings can be temporary disabled with "/ld disable" and enabled with "/ld enable". It will cause all items drop on player death. Settings status availble with "/ld status". This changes will also persist through game sessions.
 
-To display item list use "/ld settings". This list can be cleared with "/ld clear-all". To make list backup type "/ld backup" and new datastamped "locked_items.json" will be created.
+To display item list use "/ld list". This list can be cleared with "/ld clear-all". To make list backup type "/ld backup" and new datastamped "locked_items.json" will be created.
 
 You can edit "locked_items.json" manually and use "/ld reload" to reload settings from file.
 
