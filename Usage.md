@@ -20,8 +20,7 @@ For most commands usage you need hold item in main hand.
 
 All settings saves in "locked_items.json" file and applied on world loading.
 
-Disabling global item drop
------
+### Disabling global item drop
 
 If you need disable it for every such item in world. Items will have aqua-color tooltip note.
 
@@ -33,8 +32,7 @@ _Important! If item has durability (weapon, tool, etc.) you need also type "/ld 
 
 This settings can be undone with "/ld allow-global".
 
-Disabling individual item drop
------
+### Disabling individual item drop
 
 If you need disable specific item drop. Such items will have green-color tooltip note.
 
@@ -44,8 +42,7 @@ If you need disable specific item drop. Such items will have green-color tooltip
 
 This can de undone with "/ld allow-this".
 
-Other Commands
------
+### Other Commands
 
 All applied settings can be temporary disabled with "/ld disable" and enabled with "/ld enable". It will cause all items drop on player death. Settings status availble with "/ld status". This changes will also persist through game sessions.
 
